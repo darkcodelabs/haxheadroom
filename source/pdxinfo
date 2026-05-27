@@ -1,0 +1,7 @@
+name=HaxHeadroom
+author=Cory Kennedy
+description=Phreaker showcase. Hacker arcade hub demo built with 23Studios visual pack factory.
+bundleID=ai.darkcode.haxheadroom
+version=0.0.1
+buildNumber=1
+imagePath=launcher/

@@ -1,0 +1,4 @@
+build/
+*.pdx/
+.DS_Store
+*.swp
